@@ -1,0 +1,78 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 10pt;
+    
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    overflow: auto;
+    background: linear-gradient(135deg, rgb(168, 216, 168),rgb(204, 117, 204));
+    color: rgb(6, 5, 5);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+ section .leftpanel{
+    width: 400px;
+  /*  margin-left: 100px;*/
+}
+section .rightpanel{
+    background: white;
+    width: 350px;
+    height: 350px;
+    /*margin-right: 100px;*/
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+section .leftpanel h1{
+    font-size: 40pt;
+
+}
+section .leftpanel p{
+    font-size: 15pt;
+}
+section .rightpanel .caption{
+    padding-top: 15px;
+}
+section .rightpanel input{
+    height: 30px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    margin-top: 7px;
+}
+section .rightpanel .fpassword{
+    margin-top: 10px;
+    text-align: right;
+}
+section .rightpanel .fpassword span,
+section .rightpanel .signup span{
+    color: dodgerblue;
+    cursor: pointer;
+}
+section .rightpanel .fpassword span:hover,
+section .rightpanel .signup span:hover{
+    color: blue;
+}
+section .rightpanel button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background-color: dodgerblue;
+    cursor: pointer;
+    margin-top: 10px;
+    color: white;
+}
+section .rightpanel button:hover{
+    background: blue;
+}
+section .rightpanel .signup{
+    margin-top: 25px;
+}
